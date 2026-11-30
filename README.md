@@ -13,6 +13,14 @@ Explore the [character studies gallery](docs/concept-art/README.md): three visua
 
 [![Nature's Wrath character concept](docs/concept-art/natures-wrath-concept.png)](docs/concept-art/README.md)
 
+## Character motion studies
+
+[![Three heroes face a dimensional rift in the 20-second Crisis Unleashed profile promo](docs/concept-art/videos/crisis-unleashed-profile-promo-poster.jpg)](docs/concept-art/videos/crisis-unleashed-profile-promo.mp4)
+
+[Watch the 20-second profile promo](docs/concept-art/videos/crisis-unleashed-profile-promo.mp4) · [Explore the three character progressions](docs/concept-art/README.md#motion-studies)
+
+*AI-assisted visual development, not gameplay footage.*
+
 ## 🎮 Features
 
 ### Core Gameplay
