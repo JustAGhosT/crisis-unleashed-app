@@ -1,13 +1,17 @@
 # Crisis Unleashed
 
-[![CI/CD](https://img.shields.io/badge/pipeline-active-green)](https://github.com/yourusername/crisis-unleashed-app)
 [![Frontend](https://img.shields.io/badge/frontend-vite%20%2B%20react-blue)](https://vitejs.dev/)
 [![Backend](https://img.shields.io/badge/backend-fastapi-green)](https://fastapi.tiangolo.com/)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-> *A strategic digital collectible card game set in a multiverse where six unique factions battle for supremacy*
+> *A strategic digital collectible card game set in a multiverse where seven unique factions battle for supremacy*
 
 Crisis Unleashed combines deep tactical combat with rich narrative elements, featuring hero-based gameplay, faction-specific mechanics, and blockchain integration for true digital ownership of cards and assets.
+
+## Character concept art
+
+Explore the [character studies gallery](docs/concept-art/README.md): three visual directions from early concepts to more realistic treatments.
+
+[![Nature's Wrath character concept](docs/concept-art/natures-wrath-concept.png)](docs/concept-art/README.md)
 
 ## 🎮 Features
 
@@ -297,7 +301,7 @@ We welcome contributions! Please see our [Contributing Guidelines](.neuralliquid
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+No license file is currently published. Contact the maintainer before reusing project code or artwork.
 
 ## 🎯 Roadmap
 
